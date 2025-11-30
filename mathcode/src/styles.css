@@ -1,0 +1,284 @@
+/* ---------------------- GLOBAL RESET ---------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: radial-gradient(circle at top left, #0f172a, #020617);
+  color: #e5e7eb;
+  overflow-x: hidden;
+}
+
+/* ---------------------- MAIN APP WRAPPER ---------------------- */
+.app-root {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ---------------------- WELCOME PAGE ---------------------- */
+.welcome-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.welcome-card {
+  max-width: 600px;
+  width: 100%;
+  background: linear-gradient(135deg, #020617, #0b1120);
+  border-radius: 1.5rem;
+  padding: 3rem 2.5rem;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.45);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  text-align: center;
+}
+
+.welcome-title {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.welcome-subtitle {
+  font-size: clamp(0.9rem, 2vw, 1.1rem);
+  color: #9ca3af;
+  margin-bottom: 2rem;
+}
+
+/* ---------------------- BUTTONS ---------------------- */
+.primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.8rem 2rem;
+  border-radius: 999px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #022c22;
+  box-shadow: 0 12px 30px rgba(34, 197, 94, 0.4);
+  transition: all 0.15s ease-out;
+  width: 100%;
+  max-width: 240px;
+}
+
+.primary-button:hover {
+  transform: scale(1.03);
+  box-shadow: 0 16px 40px rgba(34, 197, 94, 0.55);
+}
+
+.primary-button:active {
+  transform: scale(0.98);
+}
+
+/* ---------------------- HOME PAGE ---------------------- */
+.home-page {
+  width: 100%;
+  max-width: 1300px;
+  margin: auto;
+  padding: 2rem 1.2rem 3rem;
+}
+
+/* Center header text and add spacing */
+.home-header {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.home-title {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 700;
+}
+
+.home-subtitle {
+  font-size: clamp(0.9rem, 1.3vw, 1.1rem);
+  color: #97a3b9;
+  margin-top: 0.25rem;
+}
+
+/* ---------------------- LAYOUT ---------------------- */
+
+.home-layout {
+  display: flex;
+  gap: 2rem;
+  width: 100%;
+  justify-content: space-between;
+}
+
+/* Sidebar adapting width */
+.home-left {
+  width: clamp(220px, 25%, 300px);
+  min-width: 220px;
+  max-height: 78vh;
+  overflow-y: auto;
+  position: sticky;
+  top: 1rem;
+}
+
+/* Main content */
+.home-right {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ---------------------- OPERATION SELECTION ---------------------- */
+.operations-section {
+  background: rgba(15, 23, 42, 0.9);
+  border-radius: 1.25rem;
+  padding: 1.2rem;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+}
+
+.operations-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.operation-card {
+  border-radius: 1rem;
+  padding: 0.9rem;
+  border: 1px solid transparent;
+  background: rgba(15, 23, 42, 0.95);
+  cursor: pointer;
+  transition: 0.15s ease;
+  color: inherit;
+}
+
+.operation-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 0.25rem;
+}
+
+.operation-description {
+  font-size: 0.8rem;
+  color: #9ca3af;
+}
+
+
+.operation-card:hover {
+  border-color: #22c55e;
+  transform: scale(1.03);
+}
+
+.operation-card-selected {
+  border-color: #22c55e;
+  background: rgba(22, 163, 74, 0.15);
+}
+
+/* ---------------------- INPUT SECTION ---------------------- */
+.input-section {
+  background: rgba(15, 23, 42, 0.95);
+  border-radius: 1.25rem;
+  padding: 1.25rem;
+  border: 1px solid rgba(148, 163, 184, 0.3);
+}
+
+.input-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.number-input-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.input-textarea {
+  width: 100%;
+  min-height: 120px;
+  padding: 0.8rem;
+  border-radius: 0.8rem;
+  border: 1px solid rgba(148, 163, 184, 0.5);
+  background: #020617;
+  color: white;
+  resize: vertical;
+}
+
+.error-text {
+  color: #ffaaaa;
+}
+
+/* ---------------------- SOLUTION BOX ---------------------- */
+.solution-section {
+  background: rgba(15, 23, 42, 0.95);
+  border-radius: 1.25rem;
+  padding: 1.2rem;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+}
+
+.solution-header {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.solution-result-value {
+  font-weight: 700;
+  color: #22c55e;
+}
+
+/* ---------------------- RESPONSIVE ---------------------- */
+
+@media (max-width: 1024px) {
+  .home-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .home-left {
+    width: 100%;
+    max-width: 500px;
+    position: relative;
+    max-height: none;
+  }
+
+  .home-right {
+    width: 100%;
+    max-width: 700px;
+  }
+}
+
+@media (max-width: 600px) {
+  .home-page {
+    padding: 1rem;
+  }
+
+  .operations-section,
+  .input-section,
+  .solution-section {
+    padding: 1rem;
+  }
+
+  .operation-card {
+    font-size: 0.9rem;
+  }
+
+  .primary-button {
+    width: 100%;
+  }
+}
