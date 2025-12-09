@@ -1,9 +1,5 @@
 import React, { useState } from "react";
 
-/**
- * Parse ungrouped numerical input
- * Example: "2 4 5, 8" → [2,4,5,8]
- */
 const parseNumbers = (input) => {
   const cleaned = input.trim();
   if (!cleaned) return [];
@@ -23,12 +19,6 @@ const parseNumbers = (input) => {
   return numbers;
 };
 
-/**
- * Parse grouped data input
- * Expected Format:
- *   10-20:5
- *   20-30:12
- */
 const parseGroupedData = (input) => {
   const lines = input.trim().split("\n");
 
@@ -62,9 +52,6 @@ const parseGroupedData = (input) => {
   });
 };
 
-/**
- * NumberInputForm Component
- */
 const NumberInputForm = ({ operation, onSolve }) => {
   const [rawInput, setRawInput] = useState("");
   const [error, setError] = useState("");
@@ -76,7 +63,6 @@ const NumberInputForm = ({ operation, onSolve }) => {
     try {
       let parsedData;
 
-      // Choose parser based on operation type
       if (operation?.type === "grouped") {
         parsedData = parseGroupedData(rawInput);
       } else {

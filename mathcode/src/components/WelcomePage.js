@@ -1,9 +1,5 @@
 import React from "react";
 
-/**
- * WelcomePage
- * Simple, attractive landing screen with a "Get Started" button.
- */
 const WelcomePage = ({ onGetStarted }) => {
   return (
     <div className="welcome-page">

@@ -1,9 +1,5 @@
 import React from "react";
 
-/**
- * OperationSelector
- * Displays a list of operations as selectable cards.
- */
 const OperationSelector = ({ operations, selectedId, onSelect }) => {
   return (
     <div className="operations-section">

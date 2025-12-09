@@ -1,18 +1,11 @@
-/**
- * Utility functions to perform statistical operations.
- * Each operation returns:
- * {
- *   result: number | string | number[],
- *   steps: string[]
- * }
- */
+
 
 const formatNumber = (value) => {
   if (typeof value !== "number") return String(value);
   return Number.isInteger(value) ? value.toString() : value.toFixed(4);
 };
 
-/* ---------------------- UNGROUPED FUNCTIONS ---------------------- */
+/* UNGROUPED FUNCTIONS */
 
 const computeMean = (numbers) => {
   const n = numbers.length;

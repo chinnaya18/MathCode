@@ -4,18 +4,13 @@ import OperationSelector from "./OperationSelector";
 import NumberInputForm from "./NumberInputForm";
 import SolutionBox from "./SolutionBox";
 
-/**
- * HomePage
- * Shows the list of operations, input form, and solution box.
- */
 const HomePage = () => {
   const [selectedOperationId, setSelectedOperationId] = useState("mean");
-  const [solution, setSolution] = useState(null); // { result, steps }
-  const [lastNumbers, setLastNumbers] = useState([]); // store last used numbers
+  const [solution, setSolution] = useState(null);
+  const [lastNumbers, setLastNumbers] = useState([]);
 
   const selectedOperation = getOperationById(selectedOperationId);
 
-  // Called when NumberInputForm successfully parses the numbers
   const handleSolve = (numbersArray) => {
     const operation = getOperationById(selectedOperationId);
     if (!operation) return;

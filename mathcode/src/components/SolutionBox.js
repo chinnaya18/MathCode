@@ -1,17 +1,10 @@
 import React from "react";
 
-/**
- * Helper to format numbers nicely.
- */
 const formatNumber = (value) => {
   if (typeof value !== "number") return String(value);
   return Number.isInteger(value) ? value.toString() : value.toFixed(4);
 };
 
-/**
- * SolutionBox
- * Displays the result and step-by-step explanation.
- */
 const SolutionBox = ({ operation, numbers, solution }) => {
   const hasSolution = solution && operation;
 
